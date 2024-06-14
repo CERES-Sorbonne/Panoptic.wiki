@@ -64,6 +64,8 @@ self.params = ExampleParams()
 
 #### Define Function
 Functions need to be compatible with panoptic Actions. Every function takes an `ActionContext`as the first argument. It is possible to add more arguments to be shown in the UI as long as the types are the following: `str`, `int`, `float`, `PropertyId`. Default values in the function signature are supported. The return type must always be an `ActionResult`.
+
+In this example the function will receive the default panoptic data with the `ActionContext`and a `nb`parameter that will be shown in the UI. In this case an `int`type will have a number input.
 ```python
 def my_function(ctx: ActionContext, nb: int):
 	# custom code ...
