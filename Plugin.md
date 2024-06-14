@@ -17,7 +17,7 @@ class TestParams(BaseModel):
     base_prop: PropertyId = 1  
   
   
-class ExampleParams(APlugin):  
+class PluginExample(APlugin):  
     def __init__(self, project: PluginProjectInterface, plugin_path: str):  
         super().__init__(name='PluginExample1', project, plugin_path)  
         self.params = TestParams()  
@@ -30,21 +30,21 @@ class ExampleParams(APlugin):
 		clusters = []
 		return ActionResult(groups=clusters)
 
-plugin_class = PluginExample1
+plugin_class = PluginExample
 ```
 
 ### Step-by-Step Guide
 #### Extend APlugin
 Every plugin class must extend the APlugin abstract class. It provides utility functions to make the integration of custom functions into the Action API easier
 ```python
-class PluginExample1(APlugin):
+class PluginExample(APlugin):
 	pass
 ```
 
 #### Define Unique Name
 The `APlugin`constructor needs an unique name to avoid any conflicts later.
 ```python
-class PluginExample1(APlugin):
+class PluginExample(APlugin):
 	def __init__(self, project: PluginProjectInterface, plugin_path: str): 
 		super().__init__(name='PluginExample1', project, plugin_path)  
 ```
