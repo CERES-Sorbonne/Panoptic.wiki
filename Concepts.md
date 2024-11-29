@@ -1,3 +1,5 @@
+This page is an overview of all concepts used in panoptic. It can be a good reference to understand quickly a term or to get a global view of what's inside the software. For more information on a specific concept go to the dedicated page.
+
 # Project
 
 Projects are in panoptic a way to store your work. You could for instance create different projects on a same corpus if you aim to make different annotations or import different data along the images, or even mix different image corpuses in the same project. 
@@ -17,16 +19,48 @@ A project can be configured with parameters allowing to configure each plugin de
 
 One of the hardest concept to understand in panoptic in the difference between images and instances. 
 To understand the necessity of such difference, we must consider the case of an image that was found on twitter, but posted by two different users, at different times, and with very different messages. It means that it's technically the same image, but since the contexts they appear in are so dissimilar, we might argue they are not semantically the same.
+
+![cat_instances](https://github.com/user-attachments/assets/f4fd9b06-ef26-4e8b-b10c-dfdf1379f61d)
+
+
 Which means that if we want to observe images in panoptic with their contexts stored in properties, a same image can appear multiple times in panoptic if it was found several times in the corpus with different properties. 
 
 So long story short, an image is only the group of pixels, and an image instance is the occurence of this group of pixels in a specific context. Therefore an image can have several instances, but an instance can only be bound to one image only.
 
 # Properties
+Properties are what's used in panoptic to add additionnal data that is not images. They can be imported to panoptic or manually added to create annotations on the images.
+
 ## Types
+
+Properties can be of different types depending on the kind of annotation that needs to be added. Different types will have different behaviour. For instance, date properties can allow to group images dynamically by year, month week etc... 
+
+| Property type | Description |
+| --- | --- |
+| Tag | Property can only contain a single tag |
+| MultiTags | Property can contain multiple tags |
+| URL | Clickable web url |
+| Date | A date |
+| Color | A color that can be chosen among 12 in panoptic |
+| Checkbox | Simple checkbox |
+| Number | Number that can be integer or float |
+| Text | Textual data |
+
+## Image / Instance
+
+When created / imported, properties can be linked either to images or to instances. A image property will be shared among all instances of this image and is therefore often used to describe visual features of the image. 
+An instance property is linked to a single instance of an image.
+To continue the example used earlier to describe instances, if we consider the same image posted two times on twitter: the authors, the date of publication of each time the image was posted or the comment associated with the text, all of those should be instances related and not image related:
+
+![image](https://github.com/user-attachments/assets/94e0aa96-1bad-44ae-a334-9e83fc6b7928)
+
+
 ## Tags
 ## Import
 ## Export
 # Filters, Sorts, Groups
+# Filters
+# Sorts
+# Groups
 ## Search
 # Tabs
 # Views
