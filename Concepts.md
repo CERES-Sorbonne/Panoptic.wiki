@@ -7,7 +7,7 @@ For instance, it could be interesting to work on an historical photographs datas
 ## Data
 
 When you create a project you must select a folder in which the project data will be stored. 
-Each project stores its data separately in a sqlite database
+Each project stores its data separately in a sqlite database 
 ## Parameters
 # Images and Instances
 # Properties
