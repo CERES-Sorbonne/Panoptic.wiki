@@ -55,12 +55,22 @@ To continue the example used earlier to describe instances, if we consider the s
 
 
 ## Tags
+
+The most used property types in panoptic are "tag" and "multi_tags" since they are pretty easy to create, manipulate and have autocomplete to facilitate annotations of images. Though it can be sometimes tricky to organize tags when there are a lot of them, especially since in panoptic, tags can be hierarchical AND have multiple parents.
+Therefore we also created a dedicated modal for tag management, which is often refered as "tags modal" and can allow to reorganize or rename your tags visually.
+
+![image](https://github.com/user-attachments/assets/b80f308d-ea85-4d9a-a08b-60b840617808)
+
 ## Import
+Properties can be imported through the import modal and by using a csv file.
+
 ## Export
+Properties can be exported through the export modal to a csv file, a subselection of images can also be exported along the csv file.
+
 # Filters, Sorts, Groups
-# Filters
-# Sorts
-# Groups
+## Filters
+## Sorts
+## Groups
 ## Search
 # Tabs
 # Views
