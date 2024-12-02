@@ -68,8 +68,14 @@ Properties can be imported through the import modal and by using a csv file.
 Properties can be exported through the export modal to a csv file, a subselection of images can also be exported along the csv file.
 
 # Filters, Sorts, Groups
+Panoptic allows to create dynamic views of the images based on filters, sorts and groups.
+
 ## Filters
+Filters allow to display only the images matching the condition set in a filter or a combination of filters. Multiple filters can be created on multiple properties and can be combined using AND or OR keywords.
+
 ## Sorts
+Sorts change the order in which images are displayed, they can be ascending or descending and can be applied over multiple properties, e.g : "sort by date ascending, then by text_description descending" 
+
 ## Groups
 ## Search
 # Tabs
