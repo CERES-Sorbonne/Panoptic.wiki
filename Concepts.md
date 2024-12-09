@@ -110,6 +110,28 @@ It's not easy to infer what each number represent on an image. But what we can d
 We can see that cats are considered "more similar" based on these vectors. Panoptic vectors are the same but with vectors of size 452 instead of 3.
 
 # Clusters
+
+Once vectors are computed, images can be regrouped **algorithmically** by computing clusters. Unlike groups created with the properties, clusters can be parametrized, can use several algorithm to obtain different results, and are not deterministic, running a clustering twice can lead to different results (even if most of the time it's only small changes). This also means that depending on the number of images you have, the parameters you use, and the algorithm used to compute the clusters, running a clustering can last from a few milliseconds to several minutes for the worst cases.
+On the previous image, clusters could be represented by the doted blue circles.
+
 # Similarity
+
+Once vectors are computed, the similarity between images can be obtained. Just like clusters, different algorithms can be used to compute the similarity between two images. The one used by default in panoptic is called the [cosine similarity](https://en.wikipedia.org/wiki/Cosine_similarity), with values being caped between 0 and 1. 
+
 # Execute
+
+Computations that are not one of the ones listed above can be run by using the "Execute" button, which regroups all differents execute actions provided by the plugins. The default plugin offers to search images by using text-image similarity. Other examples of computations could be:
+- find main colors of images and store them in properties
+- run OCR on the images
+- find the main topics of text properties associated to images
+- extract objects from images
+- ...
+
 # Plugins
+
+Plugins are a way to add new functionnalities to panoptic, and by enabling them on the project level, allowing to select only what you need, when you need it. Even the main deep learning functionnalities of panoptic are embedded in a plugin and panoptic can be actually used without it. (Even if the usage will of course be limited, it allows users that just want to manipulate images through their properties to be able to do so with a lightweight tool. 
+
+Plugins can add new ways of:
+- creating clusters
+- computing similarities
+- add any specific action on the images through the execute button. 
