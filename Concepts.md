@@ -77,9 +77,38 @@ Filters allow to display only the images matching the condition set in a filter 
 Sorts change the order in which images are displayed, they can be ascending or descending and can be applied over multiple properties, e.g : "sort by date ascending, then by text_description descending" 
 
 ## Groups
+
+Groups regroup images by a selected property, subgroups can be created by selecting another property. Groups can then be sorted by the value of the property or by the number of elements inside the groups.
+
 ## Search
-# Tabs
+
+You can perform a full text search across all textual properties using the search bar.
+
 # Views
+
+When displaying images you can chose how they should be presented. There are curently three different "views":
+- The default view is the grid view and is focused on the images.
+- The table view allow to visualize more and / or longer properties
+- The graph view creates graphs if you group images with a numerical or a date value. You can then hover the graph to visialize a sample of the images at each datapoint.
+
+# Tabs
+
+One main goal of panoptic is to give differents way of viewing images and to search inside the corpus at once. Therefore, we use tabs to create different workspace, wich each their own filters, sorts, groups, views and displayed properties.
+
+# Vectors
+
+To allow the use of machine learning algorithms first images are transformed in so called "vectors" (or embeddings) when imported in panoptic. 
+Basically vectors are a list of numbers each representing "features" of the images. Features are not super easy to define but they are parts of the images that the deep learning model learnt to recognize as "important" during it's training. 
+
+For instance, with super simplified vectors we could have these vectors for the following images:
+![image](https://github.com/user-attachments/assets/f4b914d0-318c-4a45-884a-62efbc482706)
+
+It's not easy to infer what each number represent on an image. But what we can do, is see that both cats have more similar vectors than the dog. With this in mind, we could then represent the images in a 2D space (for simplicity here we'll take only the first and last numbers of the vector but there are actually method that allows to compute relevant coordinates from vectors of any size, see for instance [this article on PCA](https://scikit-learn.org/dev/modules/decomposition.html#pca) ):
+
+![image](https://github.com/user-attachments/assets/c4e4ac4a-f0fe-4c21-a275-74e397ea2017)
+
+We can see that cats are considered "more similar" based on these vectors. Panoptic vectors are the same but with vectors of size 452 instead of 3.
+
 # Clusters
 # Similarity
 # Execute
