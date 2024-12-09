@@ -135,3 +135,11 @@ Plugins can add new ways of:
 - creating clusters
 - computing similarities
 - add any specific action on the images through the execute button. 
+
+[Here is the doc to create your own plugin](https://github.com/CERES-Sorbonne/Panoptic/wiki/Plugin)
+
+And feel free to check our own official plugins:
+- https://github.com/CERES-Sorbonne/PanopticML
+- https://github.com/Tyrannas/PanopticText
+- https://github.com/Tyrannas/PanopticColor
+- https://github.com/Tyrannas/PanopticOCR
